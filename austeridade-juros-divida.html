@@ -3,59 +3,82 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog — Marcelo R.P. Ferreira</title>
-<meta name="description" content="Textos e ensaios de Marcelo R.P. Ferreira.">
+<title>Austeridade, Juros da Dívida e Alternativas para o Desenvolvimento Estrutural do Brasil — Marcelo R.P. Ferreira</title>
+<meta name="description" content="Austeridade, juros da dívida pública e alternativas estruturais em saúde, educação, reindustrialização, transporte gratuito e meio ambiente.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="data:,">
 <style>
-  .post-list {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
+  .post-article {
     margin-top: 1.5rem;
   }
-  .post-item {
-    padding-bottom: 2rem;
-    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
-  }
-  .post-item:last-child {
-    border-bottom: none;
-  }
-  .post-meta {
+  .post-date {
+    text-align: center;
     font-family: 'IBM Plex Mono', monospace;
     font-size: 0.85rem;
     opacity: 0.7;
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.6rem;
   }
-  .post-item-title {
+  .post-title {
     font-family: 'Source Serif 4', serif;
-    font-size: 1.45rem;
+    font-size: 1.85rem;
     font-weight: 600;
-    line-height: 1.3;
-    margin: 0 0 0.6rem 0;
+    line-height: 1.25;
+    text-align: center;
+    margin: 0 auto 2rem auto;
   }
-  .post-item-title a {
-    text-decoration: none;
-    color: inherit;
-  }
-  .post-item-title a:hover {
-    text-decoration: underline;
-  }
-  .post-excerpt {
-    line-height: 1.65;
-    margin: 0 0 0.8rem 0;
+  .post-body p {
     text-align: justify;
+    hyphens: auto;
+    line-height: 1.75;
+    margin-bottom: 1.25rem;
   }
-  .post-read-more {
-    font-size: 0.92rem;
-    font-weight: 500;
-    text-decoration: none;
+  .table-wrap {
+    overflow-x: auto;
+    margin: 1.8rem 0;
   }
-  .post-read-more:hover {
-    text-decoration: underline;
+  .post-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+  .post-table th,
+  .post-table td {
+    padding: 0.65rem 0.75rem;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+    text-align: left;
+    vertical-align: top;
+  }
+  .post-table th {
+    font-weight: 600;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.4);
+  }
+  .post-signature {
+    text-align: right;
+    font-family: 'Source Serif 4', serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    margin: 2rem 0 2.5rem 0;
+  }
+  .post-divider {
+    border: 0;
+    border-top: 1px solid rgba(128, 128, 128, 0.25);
+    margin: 2rem 0 1.5rem 0;
+  }
+  .post-references {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  .post-references ul {
+    padding-left: 1.25rem;
+    margin-top: 0.75rem;
+  }
+  .post-references li {
+    margin-bottom: 0.55rem;
+    text-align: justify;
   }
 </style>
 </head>
@@ -64,9 +87,9 @@
   <div class="wrap">
 
     <div class="topbar">
-      <a class="back-link" href="index.html">
+      <a class="back-link" href="blog.html">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg>
-        <span class="lang-pt">Início</span><span class="lang-en">Home</span>
+        <span class="lang-pt">Blog</span><span class="lang-en">Blog</span>
       </a>
       <nav class="topbar-nav" aria-label="Seções">
         <a href="ensino.html"><span class="lang-pt">Ensino</span><span class="lang-en">Teaching</span></a>
@@ -79,29 +102,141 @@
       </button>
     </div>
 
-    <section class="page-head">
-      <p class="eyebrow">Blog</p>
-    </section>
+    <article class="post-article">
+      <p class="post-date">
+        <span class="lang-pt">06 de dezembro de 2026</span>
+        <span class="lang-en">December 6, 2026</span>
+      </p>
+      <h1 class="post-title">Austeridade, Juros da Dívida e Alternativas para o Desenvolvimento Estrutural do Brasil</h1>
 
-    <div class="post-list">
-      <article class="post-item">
-        <p class="post-meta">
-          <span class="lang-pt">06 de dezembro de 2026</span>
-          <span class="lang-en">December 6, 2026 · In Portuguese</span>
-        </p>
-        <h2 class="post-item-title">
-          <a href="austeridade-juros-divida.html">Austeridade, Juros da Dívida e Alternativas para o Desenvolvimento Estrutural do Brasil</a>
-        </h2>
-        <p class="post-excerpt">
-          <span class="lang-pt">Uma análise baseada em dados oficiais sobre o custo de oportunidade imposto pelos R$ 1,2 trilhão anuais em juros da dívida pública e o que pequenas frações desse montante permitiriam realizar em saúde, educação, reindustrialização, tarifa zero no transporte público e preservação ambiental.</span>
-          <span class="lang-en">An analysis based on official data regarding the opportunity cost imposed by R$ 1.2 trillion in annual public debt interest and what small fractions of that amount could fund in healthcare, education, reindustrialization, fare-free public transit, and environmental preservation.</span>
-        </p>
-        <a class="post-read-more" href="austeridade-juros-divida.html">
-          <span class="lang-pt">Ler texto completo →</span>
-          <span class="lang-en">Read full essay (PT) →</span>
-        </a>
-      </article>
-    </div>
+      <div class="post-body">
+        <p>O debate contemporâneo sobre os rumos do Brasil passa, necessariamente, pela discussão de alternativas ao modelo econômico neoliberal. Ao longo das últimas décadas, mesmo durante os governos liderados pelo presidente Lula e pelo Partido dos Trabalhadores, a condução macroeconômica manteve intactos os pilares desse modelo, combinando metas fiscais restritivas e política monetária de juros elevados, com a diferença fundamental, em relação a outros governos, de promover em paralelo políticas de distribuição de renda, valorização real do salário mínimo e ascensão social. Contudo, a pressão do mercado financeiro por medidas de austeridade intensificou-se progressivamente, estreitando cada vez mais a margem de manobra do Estado para investir no país. Desse movimento nasceu o Teto de Gastos no governo Temer, posteriormente substituído pelo Arcabouço Fiscal no terceiro mandato de Lula. Mais recentemente, a aprovação de um novo ajuste fiscal escancarou esse impasse: ainda que inclua medidas voltadas a revisar isenções ao setor empresarial e rentista, o ajuste retira os ganhos advindos do petróleo da base de cálculo das receitas que definem o crescimento dos investimentos em saúde e reduz o teto de crescimento real das despesas públicas de 2,5% para 2%. Na prática, essa compressão atinge diretamente áreas vitais como saúde, educação, infraestrutura, segurança e preservação ambiental.</p>
+
+        <p>Enquanto o orçamento voltado às políticas sociais e ao desenvolvimento sofre cortes e limites rígidos, o Estado brasileiro destina uma cifra significativamente alta ao pagamento de juros da dívida pública, um montante que atingiu a casa de R$ 1,2 trilhão nos últimos 12 meses, cuja apropriação concentra-se fortemente no topo da pirâmide de renda, beneficiando sobretudo os 0,1% mais ricos da população e o setor financeiro rentista. A manutenção de taxas de juros em patamares estruturalmente elevados funciona como um mecanismo permanente de transferência e sequestro da riqueza produzida pela sociedade brasileira, penalizando desproporcionalmente a população mais pobre. Ao drenar recursos e subordinar toda a política fiscal à remuneração do capital financeiro, esse arranjo impede o país de realizar transformações estruturais indispensáveis, como reindustrialização, universalização efetiva da saúde, educação pública de excelência em todas as esferas, transporte público acessível e de qualidade e preservação real do meio ambiente.</p>
+
+        <p>Um exemplo emblemático na área da saúde ilustra com precisão essa desproporção orçamentária. Pelos parâmetros oficiais do Ministério da Saúde (Portaria GM/MS nº 3.493/2024), cada Equipe de Saúde da Família (eSF) atende, em média, 3 mil pessoas e possui um custo anual total estimado em torno de R$ 700 mil. Esse valor corresponde ao custeio tripartite, no qual os gastos com salários de médicos, enfermeiros, técnicos, agentes comunitários e insumos são divididos entre União, estados e municípios, cabendo ao governo federal um repasse médio de cerca de R$ 300 mil por equipe por ano (em torno de R$ 25 mil mensais). Hoje, o país conta com aproximadamente 54.742 equipes ativas, que cobrem cerca de 164 milhões de habitantes (perto de 77% da população). Para universalizar o atendimento e alcançar os 100% da população brasileira, incorporando os cerca de 49 milhões de cidadãos ainda descobertos por meio da criação de 16.300 a 20.000 novas equipes, o desembolso direto da União, calculado exclusivamente sobre a parcela federal de R$ 300 mil anuais por equipe, ficaria entre R$ 4,89 bilhões e R$ 6,00 bilhões por ano. Esse montante representa entre <strong>0,41% e 0,50%</strong> (menos de meio por cento) da cifra anual de R$ 1,2 trilhão paga em juros da dívida.</p>
+
+        <p>Essa mesma lógica de desproporção se repete quando dimensionamos o custo de oportunidade imposto pelo rentismo em outras frentes estruturantes do país. Para visualizar de forma objetiva o que pequenas frações de R$ 1,2 trilhão permitiriam realizar, a tabela a seguir sintetiza propostas concretas em Saúde, Educação, Reindustrialização, Transporte Público Gratuito e Meio Ambiente, calculadas a partir de parâmetros oficiais e distinguidas entre investimentos únicos de implantação e despesas de custeio anual:</p>
+
+        <div class="table-wrap">
+          <table class="post-table">
+            <thead>
+              <tr>
+                <th>Área</th>
+                <th>Proposta Concreta</th>
+                <th>Custo Estimado</th>
+                <th>Fração de R$ 1,2 trilhão</th>
+                <th>Natureza do Gasto</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Saúde</td>
+                <td>Universalizar a Saúde da Família (+16,3 mil a 20 mil equipes — parcela federal)</td>
+                <td>R$ 4,89 bi a R$ 6,00 bi/ano</td>
+                <td>0,41% a 0,50%/ano</td>
+                <td>Custeio anual</td>
+              </tr>
+              <tr>
+                <td>Saúde</td>
+                <td>Construir e equipar 500 Policlínicas Regionais de Especialidades</td>
+                <td>R$ 15,00 bilhões</td>
+                <td>1,25%</td>
+                <td>Investimento único</td>
+              </tr>
+              <tr>
+                <td>Saúde</td>
+                <td>Construir e equipar 100 Hospitais Regionais/Universitários (~200 leitos)</td>
+                <td>R$ 26,00 bilhões</td>
+                <td>2,17%</td>
+                <td>Investimento único</td>
+              </tr>
+              <tr>
+                <td>Educação</td>
+                <td>Criar e custear 1,83 milhão de novas vagas em creches (meta de 60%)</td>
+                <td>R$ 18,66 bilhões/ano</td>
+                <td>1,55%/ano</td>
+                <td>Custeio anual</td>
+              </tr>
+              <tr>
+                <td>Educação</td>
+                <td>Triplicar o custeio discricionário das 69 Universidades Federais (+R$ 13 bi)</td>
+                <td>R$ 13,00 bilhões/ano</td>
+                <td>1,08%/ano</td>
+                <td>Custeio anual</td>
+              </tr>
+              <tr>
+                <td>Reindustrialização</td>
+                <td>Elevar P&amp;D do Brasil de 1,23% para 3,0% do PIB (padrão OCDE de ponta)</td>
+                <td>R$ 224,79 bilhões/ano</td>
+                <td>18,73%/ano</td>
+                <td>Investimento/Custeio anual</td>
+              </tr>
+              <tr>
+                <td>Reindustrialização</td>
+                <td>Implantar 10 complexos industriais de biotecnologia/fármacos (padrão CIBS)</td>
+                <td>R$ 70,00 bilhões</td>
+                <td>5,83%</td>
+                <td>Investimento único</td>
+              </tr>
+              <tr>
+                <td>Transporte Gratuito</td>
+                <td>Tarifa Zero universal em todas as 706 cidades acima de 50 mil hab.</td>
+                <td>R$ 78,00 bilhões/ano</td>
+                <td>6,50%/ano</td>
+                <td>Custeio anual</td>
+              </tr>
+              <tr>
+                <td>Meio Ambiente</td>
+                <td>Restaurar 12 milhões de hectares de florestas nativas (plano de 10 anos)</td>
+                <td>R$ 228 bi (R$ 22,8 bi/ano)</td>
+                <td>19,00% (1,90%/ano)</td>
+                <td>Investimento plurianual</td>
+              </tr>
+              <tr>
+                <td>Meio Ambiente</td>
+                <td>Multiplicar por 10 a verba de fiscalização do Ibama (+R$ 2,09 bi/ano)</td>
+                <td>R$ 2,09 bilhões/ano</td>
+                <td>0,17%/ano</td>
+                <td>Custeio anual</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Ainda no campo da saúde pública, além da universalização da atenção primária, um dos maiores entraves enfrentados pela população no Sistema Único de Saúde (SUS) está nas filas por consultas especializadas, exames de média complexidade (como tomografias, ressonâncias e endoscopias) e leitos hospitalares fora das capitais. Adotando o parâmetro oficial de referência do Ministério da Saúde e da Casa Civil em 2025, segundo o qual a construção e equipagem de uma policlínica regional custa R$ 30 milhões, implantar uma rede nacional com 500 novas unidades exigiria R$ 15 bilhões, o equivalente a apenas <strong>1,25%</strong> de R$ 1,2 trilhão em investimento único. Da mesma forma, tomando como referência o orçamento de implantação do Hospital Universitário do Cariri (R$ 200 milhões em obras e R$ 60 milhões em equipamentos, somando R$ 260 milhões por unidade), construir e equipar 100 novos hospitais regionais ou universitários de porte semelhante custaria R$ 26 bilhões, correspondendo a <strong>2,17%</strong> da cifra referente aos juros.</p>
+
+        <p>Na educação, o impacto de pequenas frações desse montante seria igualmente transformador, tanto na primeira infância quanto no ensino superior e na produção científica. Segundo o Censo Escolar 2025 (MEC/INEP) cruzado com projeções do IBGE, o Brasil somava 4,2 milhões de matrículas em creches, atendendo 41,8% das cerca de 10,05 milhões de crianças de 0 a 3 anos. Para alcançar a meta de 60% de cobertura (cerca de 6,03 milhões de matrículas), faltam aproximadamente 1,83 milhão de novas vagas. Considerando o Valor Anual Total por Aluno mínimo nacional do Fundeb (VAAT-MIN) para 2026 de R$ 10.194,38 por ano (Portaria Interministerial MEC/MF nº 14/2025), o custeio anual dessas novas vagas seria de R$ 18,66 bilhões por ano, ou <strong>1,55%</strong> ao ano de R$ 1,2 trilhão, enquanto a construção física de 10 mil novas creches, pelo parâmetro de repasse do FNDE em 2025 (média de R$ 3,5 milhões por unidade), custaria R$ 35 bilhões em investimento único (<strong>2,92%</strong>). No topo do sistema educacional, onde a Lei Orçamentária Anual (LOA) de 2026 destinou cerca de R$ 6,44 bilhões de verba discricionária para contas básicas, manutenção, laboratórios e assistência estudantil das 69 universidades federais, adicionar R$ 13 bilhões anuais, triplicando sua capacidade de custeio e pesquisa básica, representaria apenas <strong>1,08%</strong> ao ano da conta de juros.</p>
+
+        <p>Essa reconstrução da base científica e universitária conecta-se diretamente ao desafio da reindustrialização e da superação da dependência primário-exportadora. De acordo com o Ministério da Ciência, Tecnologia e Inovação (MCTI, ano-base 2024), o Brasil investiu apenas 1,23% do PIB em Pesquisa e Desenvolvimento (P&amp;D), patamar muito distante de economias industrializadas líderes como Coreia do Sul, Alemanha, Japão e Estados Unidos, que superam 3% do PIB. Considerando o PIB brasileiro de 2025 em R$ 12,7 trilhões (IBGE), elevar o P&amp;D nacional em 1,77% para atingir o padrão de ponta de 3,0% do PIB exigiria R$ 224,79 bilhões por ano, equivalente a <strong>18,73%</strong> ao ano de R$ 1,2 trilhão (ou R$ 97,79 bilhões anuais, equivalentes a <strong>8,15%</strong> ao ano, em um salto intermediário para 2,0% do PIB). Paralelamente, usando como referência de política industrial o Complexo Industrial de Biotecnologia em Saúde (CIBS/Fiocruz), projetado para produzir 120 milhões de frascos de vacinas e biofármacos por ano, com investimento estimado em R$ 7 bilhões (Ministério da Saúde, 2026), implantar 10 grandes complexos industriais estratégicos em setores críticos como farmoquímicos, insumos hospitalares, fertilizantes e semicondutores custaria R$ 70 bilhões, ou <strong>5,83%</strong> de um único ano de juros.</p>
+
+        <p>Ao mesmo tempo em que impulsiona a produção e a educação, um projeto de desenvolvimento precisa garantir o direito à cidade e aliviar o orçamento das famílias trabalhadoras por meio do transporte público gratuito. O estudo técnico <em>Caminhos para a Tarifa Zero</em> (novembro de 2025), elaborado a partir da Pesquisa Nacional de Mobilidade (PEMOB/Ministério das Cidades) e de dados do IBGE, calculou que implantar a Tarifa Zero universal todos os dias nas 706 cidades brasileiras com mais de 50 mil habitantes, já incluindo a ampliação de frota e de oferta necessária para absorver o aumento de passageiros, custaria R$ 78 bilhões por ano, beneficiando 124 milhões de pessoas (cerca de R$ 827 por usuário ao ano). Esse investimento contínuo equivale a <strong>6,50%</strong> ao ano de R$ 1,2 trilhão e, segundo levantamento da UnB e da UFRJ (maio de 2026), devolveria R$ 45,6 bilhões anuais diretamente ao orçamento dos trabalhadores apenas nas capitais e regiões metropolitanas (sendo que uma etapa inicial de gratuidade aos fins de semana custaria entre R$ 11 bilhões e R$ 12 bilhões ao ano, conforme o Ministério das Cidades, ou <strong>0,92% a 1,00%</strong> da cifra de juros).</p>
+
+        <p>Nenhuma dessas transformações, contudo, será sustentável no século XXI sem enfrentar a crise climática e garantir a preservação efetiva dos biomas brasileiros. De acordo com estudo do Instituto Escolhas em parceria com a Biodendro Consultoria Florestal, cumprir integralmente a meta nacional de restaurar 12 milhões de hectares de florestas nativas exige um investimento total de R$ 228 bilhões (média de R$ 19 mil por hectare), com potencial de gerar 2,5 milhões de empregos e remover 4,3 bilhões de toneladas de CO₂ da atmosfera. Esse esforço total equivale a <strong>19,00%</strong> de um único ano de juros e, diluído em um plano de dez anos (R$ 22,8 bilhões por ano), representa apenas <strong>1,90%</strong> ao ano de R$ 1,2 trilhão. Na frente de proteção e comando, diante de uma LOA 2026 que fixou o orçamento inteiro do Ministério do Meio Ambiente e Mudança do Clima (MMA) em R$ 4,67 bilhões e destinou apenas R$ 232,7 milhões à fiscalização ambiental do Ibama, multiplicar por dez a verba de fiscalização do órgão (+R$ 2,09 bilhões ao ano) custaria <strong>0,17%</strong> ao ano, enquanto multiplicar por cinco o orçamento integral do ministério (+R$ 18,68 bilhões ao ano) corresponderia a <strong>1,56%</strong> ao ano.</p>
+
+        <p>Quando reunimos em um único pacote anual recorrente todas essas metas contínuas, universalizar a parcela federal da Estratégia Saúde da Família (até R$ 6,00 bilhões), criar e custear 1,83 milhão de novas vagas em creches (R$ 18,66 bilhões), triplicar o custeio discricionário das 69 universidades federais (+R$ 13,00 bilhões), elevar o investimento nacional em P&amp;D para 2% do PIB (+R$ 97,79 bilhões), financiar a Tarifa Zero universal nas 706 cidades acima de 50 mil habitantes (R$ 78,00 bilhões), executar em dez anos a restauração de 12 milhões de hectares de florestas (R$ 22,80 bilhões/ano) e multiplicar por cinco o orçamento do Ministério do Meio Ambiente (+R$ 18,68 bilhões), o custo total soma <strong>R$ 254,93 bilhões por ano</strong>, o que equivale a <strong>21,24%</strong> da cifra de R$ 1,2 trilhão destinada aos juros da dívida.</p>
+
+        <p>Diante dessa realidade evidenciada por números, fica claro que o país está diante de uma escolha histórica e inadiável: de um lado, a manutenção do <em>status quo</em>, o modelo econômico atual, no qual alguns avanços sociais e pontuais são alcançados, mas a estrutura profunda do país não muda e segue subordinada ao rentismo e à austeridade fiscal; de outro, uma ruptura consciente com esse paradigma, um caminho em que poderíamos enfrentar custos iniciais e pressões de curto prazo, como o eventual crescimento da inflação, mas colheríamos desenvolvimento efetivo, soberania produtiva e justiça social no médio e no longo prazo. Optar por essa transformação significa, enfim, deixar de ser eternamente o "país do futuro" para começar a escrever, desde já, um novo presente.</p>
+      </div>
+
+      <p class="post-signature">Marcelo Ferreira</p>
+
+      <hr class="post-divider">
+
+      <div class="post-references">
+        <p><strong>Fontes e referências dos dados:</strong></p>
+        <ul>
+          <li><strong>Banco Central do Brasil (BCB):</strong> Nota à Imprensa — Estatísticas Fiscais (dados de juros nominais do setor público consolidado, 2024–2025).</li>
+          <li><strong>Ministério da Saúde / Casa Civil:</strong> Portaria GM/MS nº 3.493/2024 e guia <em>Mais Saúde da Família</em> (parâmetros de cobertura de 3.000 pessoas por equipe, custeio tripartite de ~R$ 700 mil/ano, repasse federal médio de ~R$ 300 mil/ano e ~54.742 equipes ativas); parâmetro de investimento para Policlínicas Regionais (R$ 30 milhões/unidade, 2025), Hospital Universitário do Cariri (R$ 260 milhões, 2024) e Complexo Industrial de Biotecnologia em Saúde — CIBS/Fiocruz (R$ 7 bilhões, novembro de 2026).</li>
+          <li><strong>IBGE:</strong> Contas Nacionais Trimestrais — PIB brasileiro de 2025 em valores correntes (R$ 12,7 trilhões) e projeções populacionais.</li>
+          <li><strong>Ministério da Educação (MEC) / INEP / MF / FNDE:</strong> Censo Escolar 2025 (matrículas e cobertura de creches de 0 a 3 anos); Portaria Interministerial MEC/MF nº 14, de 29 de dezembro de 2025 (VAAT-MIN do Fundeb 2026 de R$ 10.194,38); e parâmetro de repasse do FNDE para construção de creches e escolas (julho de 2025: R$ 1,77 bilhão para 505 unidades).</li>
+          <li><strong>Congresso Nacional (LOA 2026) e Andifes:</strong> Orçamento discricionário das 69 universidades federais (2026) e dotações orçamentárias do Ministério do Meio Ambiente (R$ 4,67 bilhões) e da fiscalização ambiental do Ibama (R$ 232,7 milhões).</li>
+          <li><strong>Ministério da Ciência, Tecnologia e Inovação (MCTI):</strong> Indicadores Nacionais de Ciência, Tecnologia e Inovação — dispêndio em P&amp;D como proporção do PIB (1,23% em 2024).</li>
+          <li><strong>Fundação Rosa Luxemburgo / PEMOB (Ministério das Cidades) / UnB / UFRJ:</strong> Estudo técnico <em>Caminhos para a Tarifa Zero</em> (novembro de 2025); estimativa do Ministério das Cidades para gratuidade aos fins de semana (novembro de 2026); e levantamento da UnB / UFRJ sobre impacto na renda dos passageiros (maio de 2026).</li>
+          <li><strong>Instituto Escolhas / Biodendro Consultoria Florestal:</strong> Estudo <em>Quanto o Brasil precisa investir, hoje, para recuperar 12 milhões de hectares de florestas?</em> (com dados do Observatório da Restauração e Recuperação).</li>
+        </ul>
+      </div>
+    </article>
 
     <footer class="footer">
       <p>© <span id="year">2026</span> Marcelo R.P. Ferreira. <span class="lang-pt">Alguns direitos reservados.</span><span class="lang-en">Some rights reserved.</span> <a href="http://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a></p>
