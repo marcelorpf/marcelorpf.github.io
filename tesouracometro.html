@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tesouraçômetro: quanto do tesouraço de Flávio os ajustes de Lula já alcançaram — Marcelo R.P. Ferreira</title>
-<meta name="description" content="Medidor que acompanha quanto do tesouraço prometido por Flávio Bolsonaro já foi alcançado pelos ajustes fiscais do governo Lula para 2027, contando só gastos primários.">
+<meta name="description" content="Medidor que compara os cortes de gasto primário do governo Lula para 2027 que atingem diretamente a população com o tamanho do tesouraço prometido por Flávio Bolsonaro.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -25,6 +25,9 @@
   .post-table .tag { font-size: 0.66rem; }
   .post-table .tag.incerto { color: #9a5a12; background: rgba(201, 154, 46, 0.14); }
   .post-table .tag.potencial { color: var(--muted); background: rgba(111, 106, 99, 0.1); }
+  .post-table .tag.fora { color: var(--muted); background: transparent; border: 1px dashed var(--line); }
+  .post-table tr.fora td { color: var(--muted); }
+  .post-table tr.fora td:first-child { text-decoration: line-through; text-decoration-color: rgba(111,106,99,.5); }
   .post-signature { text-align: right; font-family: 'Source Serif 4', serif; font-style: italic; font-size: 1.05rem; margin: 2rem 0 2.5rem 0; }
   .post-divider { border: 0; border-top: 1px solid rgba(128, 128, 128, 0.25); margin: 2rem 0 1.5rem 0; }
   .post-references { font-size: 0.9rem; line-height: 1.6; }
@@ -87,11 +90,11 @@
       <p class="update-note">Atualizado em <span id="atualizado">—</span> · acompanhamento contínuo</p>
 
       <div class="post-body">
-        <p class="lead-number">Os cortes de gasto primário anunciados pelo governo Lula para 2027 já equivalem a cerca de <b id="pct-mid">—</b> do tesouraço, numa faixa de <b id="pct-min">—</b> a <b id="pct-max">—</b>.</p>
+        <p class="lead-number">Só os cortes de gasto primário que atingem diretamente a população, anunciados pelo governo Lula para 2027, já equivalem a cerca de <b id="pct-mid">—</b> do tamanho do tesouraço, numa faixa de <b id="pct-min">—</b> a <b id="pct-max">—</b>.</p>
 
         <p>O tesouraço foi uma das propostas mais combatidas pela campanha de Lula e pela militância de esquerda em 2026. No início do segundo turno, a campanha petista divulgou vídeo associando o tesouraço a cortes em programas sociais: <a href="https://m.imirante.com/noticias/brasil/2026/10/06/ipolitica-campanha-de-lula-associa-tesouraco-de-flavio-bolsonaro-a-cortes-em-programas-sociais" target="_blank" rel="noopener">“quando um dos Bolsonaros fala em corte, é preciso relembrar para não repetir”</a>. O próprio Lula disse que o tesouraço iria <a href="https://sbtnews.sbt.com.br/noticia/politica/lula-tesouraco-de-flavio-vai-meter-a-mao-no-trabalhador" target="_blank" rel="noopener">“meter a mão” no trabalhador</a> e pesar sobretudo sobre os mais pobres. O Dieese, mantido pelas centrais sindicais, estimou que o plano poderia <a href="https://almapreta.com.br/sessao/politica/tesouraco-flavio-bolsonaro-desemprego-renda/" target="_blank" rel="noopener">eliminar cerca de 2,2 milhões de empregos</a>. Depois da eleição, o ministro Guilherme Boulos resumiu: <a href="https://www.terra.com.br/noticias/brasil/politica/boulos-rejeita-cortes-sociais-e-diz-que-tesouraco-foi-derrotado-nas-urnas,b41932c3ea246e0376630bd1b00f1e20tiefu468.html" target="_blank" rel="noopener">“O Tesouraço foi derrotado nas urnas e pela mobilização popular”</a>.</p>
 
-        <p>Derrotado nas urnas, o tesouraço virou régua. Este medidor acompanha quanto dele os ajustes fiscais do próprio governo Lula já alcançaram, e é atualizado a cada novo ajuste ou corte anunciado.</p>
+        <p>Derrotado nas urnas, o tesouraço virou régua. Este medidor compara com ele os cortes do próprio governo Lula que atingem diretamente a população, e é atualizado a cada novo ajuste ou corte anunciado.</p>
 
         <div class="gauge-card">
           <p class="eyebrow">O medidor</p>
@@ -101,7 +104,8 @@
         </div>
 
         <h2>Como ler</h2>
-        <p>A régua é o tesouraço: a campanha de Flávio Bolsonaro discutiu cortar entre R$ <span id="ref-min">—</span> bi e R$ <span id="ref-max">—</span> bi por ano em despesas primárias a partir de 2027. Do lado de Lula, entram só medidas que reduzem gasto primário em 2027. Aumentos de receita, como tributar bancos ou big techs, ficam de fora, porque o tesouraço também era só corte de gasto.</p>
+        <p>A régua é o tamanho total do tesouraço: a campanha de Flávio Bolsonaro discutiu cortar entre R$ <span id="ref-min">—</span> bi e R$ <span id="ref-max">—</span> bi por ano em despesas primárias a partir de 2027, da máquina pública aos programas sociais. Do lado de Lula, entram só os cortes de gasto primário de 2027 que atingem a população, como benefícios previdenciários e assistenciais, educação, saúde e o espaço para serviços públicos. Ficam fora da conta o corte nas emendas parlamentares, o custeio administrativo da máquina (aluguel, energia, limpeza, diárias, contratos) e os fundos partidário e eleitoral. Aumentos de receita, como tributar bancos ou big techs, também ficam de fora, porque o tesouraço era só corte de gasto.</p>
+        <p>A comparação, portanto, é entre o que o governo Lula já corta da população e o tamanho do corte total que Flávio prometia. Como o tesouraço também atingiria a máquina pública, a régua é mais larga do que a fatia de Lula que está sendo medida.</p>
         <p>O percentual central divide o ponto médio dos cortes pelo ponto médio da régua. A faixa vai do corte mínimo dividido pela meta maior até o corte máximo dividido pela meta menor.</p>
 
         <h2>Três cenários</h2>
@@ -114,7 +118,7 @@
         </div>
 
         <h2>Medidas contabilizadas</h2>
-        <p>Valores em R$ bilhões, com o impacto estimado sobre o gasto primário de 2027.</p>
+        <p>Valores em R$ bilhões, com o impacto estimado sobre o gasto primário de 2027. As medidas marcadas como “fora da conta” aparecem por transparência, mas não entram no medidor.</p>
         <div class="table-wrap">
           <table class="post-table">
             <thead><tr><th>Medida</th><th>Etapa</th><th>Tipo</th><th class="n">Mín.</th><th class="n">Máx.</th><th>Fonte</th></tr></thead>
@@ -127,6 +131,7 @@
           <li><b>Etapa 2 ainda é proposta</b>: o plano de 7/12 depende de aprovação do Congresso. Os cortes de 30% em emendas, fundos e custeio são acionados por um gatilho previsto na PEC; os valores aqui são as estimativas do governo para 2027.</li>
           <li><b>Precatórios</b>: a proposta prevê negociação, revisão e compensação de dívidas judiciais. Parte do efeito pode ser só adiamento, por isso só entram a partir do cenário central.</li>
           <li><b>Piso do SUS</b>: a mudança reduz a obrigação mínima de gasto em saúde, mas o governo pode gastar acima dela. As estimativas variam: a Frente pela Vida falou em R$ 10 a 20 bi por ano; outras entidades, em até R$ 10 bi. Por isso só entra no cenário amplo.</li>
+          <li><b>Contingenciamento e regra de 1,8%</b>: são limites gerais, sem destino definido. Entram na conta porque comprimem o espaço para serviços públicos, mas quanto disso vai cair sobre a população só se saberá na execução do Orçamento.</li>
           <li><b>Limite de 2% do PLP 299/2026</b>: a redução do teto de crescimento de 2,5% para 2% é alcançada por contingenciamento, então já está contada na contenção da etapa 1 (a Consultoria do Senado estimou cerca de R$ 12,5 bi em 2027).</li>
           <li><b>Sobreposição</b>: a nova regra de 1,8% da etapa 2 pode se sobrepor à etapa 1. Os números oficiais não deixam claro se o efeito foi medido a partir de 2,5% ou de 2%.</li>
           <li><b>Horizontes</b>: a régua usa a formulação de R$ 150 a 200 bi por ano a partir de 2027. Outras falas da campanha mencionavam um ajuste nos primeiros 18 meses de governo. As medidas aqui valem para 2027, e novas rodadas de ajuste aumentam o percentual.</li>
@@ -162,6 +167,9 @@
    tipo: "corte" (redução de fato), "incerto" (efeito sobre o gasto incerto, ex.: precatórios)
          ou "potencial" (abre espaço para corte, ex.: piso do SUS).
    min/max: impacto em gasto primário de 2027, em R$ bilhões.
+   alcance: "populacao" (atinge a população, entra na conta) ou "fora"
+            (não atinge diretamente: emendas, custeio administrativo, fundos
+            partidário e eleitoral; aparece na tabela, mas não entra na conta).
    Medidas com o mesmo texto em "etapa" formam uma faixa no medidor.
    ===================================================================== */
 const ATUALIZADO = "08/12/2026";
@@ -173,25 +181,25 @@ const TESOURACO = {
 };
 
 const MEDIDAS = [
-  { etapa: "Etapa 1 – PLP 299/2026 (nov/2026)", medida: "Contenção de despesas por contingenciamento (inclui o teto de 2%)", tipo: "corte", min: 12.8, max: 18.3,
+  { alcance: "populacao", etapa: "Etapa 1 – PLP 299/2026 (nov/2026)", medida: "Contenção de despesas por contingenciamento (inclui o teto de 2%)", tipo: "corte", min: 12.8, max: 18.3,
     fonte: "Nota técnica DIAP", url: "https://www.diap.org.br/images/stories/NOTA_PLP_299_2026.pdf" },
-  { etapa: "Etapa 1 – PLP 299/2026 (nov/2026)", medida: "Piso federal do SUS: imposto de exportação de petróleo fora do cálculo da RCL até 2030", tipo: "potencial", min: 10, max: 20,
+  { alcance: "populacao", etapa: "Etapa 1 – PLP 299/2026 (nov/2026)", medida: "Piso federal do SUS: imposto de exportação de petróleo fora do cálculo da RCL até 2030", tipo: "potencial", min: 10, max: 20,
     fonte: "Frente pela Vida / Cebes", url: "https://cebes.org.br/frente-pela-vida-divulga-nota-contra-ajuste-fiscal-do-plp-299-2026/" },
-  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% nas emendas parlamentares", tipo: "corte", min: 17.2, max: 17.2,
+  { alcance: "fora", etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% nas emendas parlamentares", tipo: "corte", min: 17.2, max: 17.2,
     fonte: "Sincovaga Notícias", url: "https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" },
-  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Revisão e combate a fraudes na Previdência e no BPC", tipo: "corte", min: 16, max: 16,
+  { alcance: "populacao", etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Revisão e combate a fraudes na Previdência e no BPC", tipo: "corte", min: 16, max: 16,
     fonte: "IstoÉ Dinheiro", url: "https://istoedinheiro.com.br/pacote-fiscal-2026-economistas-teto-gastos-divida" },
-  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Precatórios: negociação, revisão e compensação de dívidas judiciais", tipo: "incerto", min: 15, max: 15,
+  { alcance: "populacao", etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Precatórios: negociação, revisão e compensação de dívidas judiciais", tipo: "incerto", min: 15, max: 15,
     fonte: "Sincovaga Notícias", url: "https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" },
-  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Nova regra de limite de gastos (PEC, 1,8% real)", tipo: "corte", min: 12.3, max: 12.3,
+  { alcance: "populacao", etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Nova regra de limite de gastos (PEC, 1,8% real)", tipo: "corte", min: 12.3, max: 12.3,
     fonte: "Tribuna do Sertão", url: "https://www.tribunadosertao.com.br/financas/2026/12/07/1039244-entenda-ponto-a-ponto-o-novo-pacote-fiscal-do-governo" },
-  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Fundeb: parte da complementação da União passa a custear merenda e transporte escolar", tipo: "corte", min: 7.5, max: 7.5,
+  { alcance: "populacao", etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Fundeb: parte da complementação da União passa a custear merenda e transporte escolar", tipo: "corte", min: 7.5, max: 7.5,
     fonte: "Sem Pauta", url: "https://sempauta.com.br/noticia/54423/corte-de-emendas-freio-nos-gastos-e-aumento-de-impostos-entenda-o-novo-pacote-fiscal-do-governo.html" },
-  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Regras mais duras para concessões judiciais (mesmos critérios INSS/Justiça, inclui BPC)", tipo: "corte", min: 5.9, max: 5.9,
+  { alcance: "populacao", etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Regras mais duras para concessões judiciais (mesmos critérios INSS/Justiça, inclui BPC)", tipo: "corte", min: 5.9, max: 5.9,
     fonte: "IstoÉ Dinheiro", url: "https://istoedinheiro.com.br/pacote-fiscal-2026-economistas-teto-gastos-divida" },
-  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% no custeio administrativo (exceto saúde e educação)", tipo: "corte", min: 4.1, max: 4.1,
+  { alcance: "fora", etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% no custeio administrativo (exceto saúde e educação)", tipo: "corte", min: 4.1, max: 4.1,
     fonte: "Sincovaga Notícias", url: "https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" },
-  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% nos fundos partidário e eleitoral", tipo: "corte", min: 0.5, max: 0.5,
+  { alcance: "fora", etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% nos fundos partidário e eleitoral", tipo: "corte", min: 0.5, max: 0.5,
     fonte: "Sincovaga Notícias", url: "https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" }
 ];
 /* ===================== fim dos dados ===================== */
@@ -203,20 +211,21 @@ const MEDIDAS = [
   const CORES = ["--c1", "--c2", "--c3", "--c4", "--c5", "--c6"].map((v) => `var(${v})`);
   const metaMeio = (TESOURACO.min + TESOURACO.max) / 2;
   const soma = (arr, k) => arr.reduce((s, m) => s + Number(m[k]), 0);
+  const NA_CONTA = MEDIDAS.filter((m) => m.alcance !== "fora");
 
   const CENARIOS = [
     ["Conservador", ["corte"]],
     ["Central", ["corte", "incerto"]],
     ["Amplo", ["corte", "incerto", "potencial"]]
   ].map(([nome, tipos]) => {
-    const sel = MEDIDAS.filter((m) => tipos.includes(m.tipo));
+    const sel = NA_CONTA.filter((m) => tipos.includes(m.tipo));
     const min = soma(sel, "min"), max = soma(sel, "max");
     return { nome, min, max, pmin: min / TESOURACO.max * 100, pmid: (min + max) / 2 / metaMeio * 100, pmax: max / TESOURACO.min * 100 };
   });
   const central = CENARIOS.find((c) => c.nome === "Central");
 
   const etapas = [];
-  MEDIDAS.filter((m) => m.tipo !== "potencial").forEach((m) => {
+  NA_CONTA.filter((m) => m.tipo !== "potencial").forEach((m) => {
     let e = etapas.find((x) => x.etapa === m.etapa);
     if (!e) { e = { etapa: m.etapa, min: 0, max: 0 }; etapas.push(e); }
     e.min += Number(m.min); e.max += Number(m.max);
@@ -256,7 +265,9 @@ const MEDIDAS = [
     const tr = tm.insertRow();
     tr.insertCell().textContent = m.medida;
     tr.insertCell().textContent = m.etapa;
-    const tag = document.createElement("span"); tag.className = "tag " + m.tipo; tag.textContent = TIPOS[m.tipo] || m.tipo;
+    const tag = document.createElement("span");
+    if (m.alcance === "fora") { tag.className = "tag fora"; tag.textContent = "Fora da conta"; tr.className = "fora"; }
+    else { tag.className = "tag " + m.tipo; tag.textContent = TIPOS[m.tipo] || m.tipo; }
     tr.insertCell().append(tag);
     const c4 = tr.insertCell(); c4.className = "n"; c4.textContent = fmt(m.min);
     const c5 = tr.insertCell(); c5.className = "n"; c5.textContent = fmt(m.max);
