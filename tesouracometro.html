@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tesouraçômetro: quanto do tesouraço de Flávio os ajustes de Lula já alcançaram — Marcelo R.P. Ferreira</title>
+<meta name="description" content="Medidor que acompanha quanto do tesouraço prometido por Flávio Bolsonaro já foi alcançado pelos ajustes fiscais do governo Lula para 2027, contando só gastos primários.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:,">
+<style>
+  .post-article { margin-top: 1.5rem; }
+  .post-date { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 0.85rem; opacity: 0.7; margin-bottom: 0.6rem; }
+  .post-title { font-family: 'Source Serif 4', serif; font-size: 1.85rem; font-weight: 600; line-height: 1.25; text-align: center; margin: 0 auto 2rem auto; }
+  .post-body p { text-align: justify; hyphens: auto; line-height: 1.75; margin-bottom: 1.25rem; }
+  .post-body h2 { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin: 2.2rem 0 0.8rem; }
+  .post-body a { color: var(--accent); }
+  .table-wrap { overflow-x: auto; margin: 1.2rem 0 1.8rem; }
+  .post-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; line-height: 1.45; }
+  .post-table th, .post-table td { padding: 0.55rem 0.6rem; border-bottom: 1px solid rgba(128, 128, 128, 0.25); text-align: left; vertical-align: top; }
+  .post-table th { font-weight: 600; border-bottom: 2px solid rgba(128, 128, 128, 0.4); }
+  .post-table .n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .post-table .tag { font-size: 0.66rem; }
+  .post-table .tag.incerto { color: #9a5a12; background: rgba(201, 154, 46, 0.14); }
+  .post-table .tag.potencial { color: var(--muted); background: rgba(111, 106, 99, 0.1); }
+  .post-signature { text-align: right; font-family: 'Source Serif 4', serif; font-style: italic; font-size: 1.05rem; margin: 2rem 0 2.5rem 0; }
+  .post-divider { border: 0; border-top: 1px solid rgba(128, 128, 128, 0.25); margin: 2rem 0 1.5rem 0; }
+  .post-references { font-size: 0.9rem; line-height: 1.6; }
+  .post-references ul { padding-left: 1.25rem; margin-top: 0.75rem; }
+  .post-references li { margin-bottom: 0.55rem; text-align: justify; }
+  .post-references a { color: var(--accent); }
+  .post-notes { padding-left: 1.25rem; line-height: 1.7; }
+  .post-notes li { margin-bottom: 0.6rem; text-align: justify; }
+
+  /* medidor */
+  .tm-post {
+    --fg: var(--ink); --track: var(--line); --ref: #9C968C;
+    --c1: #B5654A; --c2: #38536B; --c3: #7A8B3A; --c4: #8A6A9E; --c5: #C99A2E; --c6: #3D8A6E;
+  }
+  .lead-number { font-family: var(--serif); font-size: 1.2rem; line-height: 1.55; text-align: left !important; }
+  .lead-number b { font-variant-numeric: tabular-nums; }
+  .gauge-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; margin: 1.8rem 0; }
+  .gauge-card .eyebrow { margin-bottom: 8px; }
+  .gauge { position: relative; }
+  .gauge svg { display: block; width: 100%; height: auto; }
+  .gauge .tick { fill: var(--muted); font-size: 12px; font-family: var(--mono); }
+  .gauge .big { font-family: var(--serif); fill: var(--ink); }
+  .gauge .sub { fill: var(--muted); font-size: 13px; font-family: var(--sans); }
+  .tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0,0,0,.1); border-radius: 8px; padding: 8px 10px; font-size: 0.82rem; max-width: 250px; line-height: 1.4; }
+  .tip strong { display: block; }
+  .legend { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 0.86rem; }
+  .legend li { display: flex; align-items: center; gap: 8px; }
+  .legend .sw { width: 12px; height: 12px; border-radius: 3px; flex: none; }
+  .legend .num { margin-left: auto; color: var(--muted); font-family: var(--mono); font-size: 0.78rem; text-align: right; }
+  .gauge-note { color: var(--muted); font-size: 0.85rem; margin: 12px 0 0 !important; text-align: left !important; line-height: 1.55 !important; }
+  .update-note { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); text-align: center; margin-top: -1.2rem; margin-bottom: 1.6rem; }
+</style>
+</head>
+<body data-lang="pt">
+
+  <div class="wrap">
+
+    <div class="topbar">
+      <a class="back-link" href="blog.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg>
+        <span class="lang-pt">Blog</span><span class="lang-en">Blog</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Seções">
+        <a href="ensino.html"><span class="lang-pt">Ensino</span><span class="lang-en">Teaching</span></a>
+        <a href="gkrreg.html">gkrreg</a>
+        <a href="sobre.html"><span class="lang-pt">Sobre</span><span class="lang-en">About</span></a>
+        <a href="blog.html" class="current">Blog</a>
+      </nav>
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language" style="position:static;">
+        <span class="lt-pt">PT</span><span class="lt-sep">/</span><span class="lt-en">EN</span>
+      </button>
+    </div>
+
+    <article class="post-article tm-post">
+      <p class="post-date">
+        <span class="lang-pt">08 de dezembro de 2026</span>
+        <span class="lang-en">December 8, 2026</span>
+      </p>
+      <h1 class="post-title">Tesouraçômetro: quanto do tesouraço de Flávio os ajustes de Lula já alcançaram</h1>
+      <p class="update-note">Atualizado em <span id="atualizado">—</span> · acompanhamento contínuo</p>
+
+      <div class="post-body">
+        <p class="lead-number">Os cortes de gasto primário anunciados pelo governo Lula para 2027 já equivalem a cerca de <b id="pct-mid">—</b> do tesouraço, numa faixa de <b id="pct-min">—</b> a <b id="pct-max">—</b>.</p>
+
+        <p>O tesouraço foi uma das propostas mais combatidas pela campanha de Lula e pela militância de esquerda em 2026. No início do segundo turno, a campanha petista divulgou vídeo associando o tesouraço a cortes em programas sociais: <a href="https://m.imirante.com/noticias/brasil/2026/10/06/ipolitica-campanha-de-lula-associa-tesouraco-de-flavio-bolsonaro-a-cortes-em-programas-sociais" target="_blank" rel="noopener">“quando um dos Bolsonaros fala em corte, é preciso relembrar para não repetir”</a>. O próprio Lula disse que o tesouraço iria <a href="https://sbtnews.sbt.com.br/noticia/politica/lula-tesouraco-de-flavio-vai-meter-a-mao-no-trabalhador" target="_blank" rel="noopener">“meter a mão” no trabalhador</a> e pesar sobretudo sobre os mais pobres. O Dieese, mantido pelas centrais sindicais, estimou que o plano poderia <a href="https://almapreta.com.br/sessao/politica/tesouraco-flavio-bolsonaro-desemprego-renda/" target="_blank" rel="noopener">eliminar cerca de 2,2 milhões de empregos</a>. Depois da eleição, o ministro Guilherme Boulos resumiu: <a href="https://www.terra.com.br/noticias/brasil/politica/boulos-rejeita-cortes-sociais-e-diz-que-tesouraco-foi-derrotado-nas-urnas,b41932c3ea246e0376630bd1b00f1e20tiefu468.html" target="_blank" rel="noopener">“O Tesouraço foi derrotado nas urnas e pela mobilização popular”</a>.</p>
+
+        <p>Derrotado nas urnas, o tesouraço virou régua. Este medidor acompanha quanto dele os ajustes fiscais do próprio governo Lula já alcançaram, e é atualizado a cada novo ajuste ou corte anunciado.</p>
+
+        <div class="gauge-card">
+          <p class="eyebrow">O medidor</p>
+          <div class="gauge" id="gauge" role="img" aria-label="Medidor do percentual do tesouraço alcançado pelos cortes de gasto primário"></div>
+          <ul class="legend" id="legenda"></ul>
+          <p class="gauge-note">Cada faixa colorida é uma etapa de ajuste, no cenário central. O arco fino por fora mostra a faixa de incerteza: do menor corte sobre a meta maior ao maior corte sobre a meta menor.</p>
+        </div>
+
+        <h2>Como ler</h2>
+        <p>A régua é o tesouraço: a campanha de Flávio Bolsonaro discutiu cortar entre R$ <span id="ref-min">—</span> bi e R$ <span id="ref-max">—</span> bi por ano em despesas primárias a partir de 2027. Do lado de Lula, entram só medidas que reduzem gasto primário em 2027. Aumentos de receita, como tributar bancos ou big techs, ficam de fora, porque o tesouraço também era só corte de gasto.</p>
+        <p>O percentual central divide o ponto médio dos cortes pelo ponto médio da régua. A faixa vai do corte mínimo dividido pela meta maior até o corte máximo dividido pela meta menor.</p>
+
+        <h2>Três cenários</h2>
+        <p>O conservador conta só cortes de fato. O central inclui medidas de efeito incerto, como a negociação de precatórios, que pode ser em parte só adiamento. O amplo inclui reduções potenciais, como a do piso do SUS, que abrem espaço para corte sem obrigá-lo.</p>
+        <div class="table-wrap">
+          <table class="post-table">
+            <thead><tr><th>Cenário</th><th class="n">Corte mín. (R$ bi)</th><th class="n">Corte máx. (R$ bi)</th><th class="n">% mín.</th><th class="n">% central</th><th class="n">% máx.</th></tr></thead>
+            <tbody id="tab-cenarios"></tbody>
+          </table>
+        </div>
+
+        <h2>Medidas contabilizadas</h2>
+        <p>Valores em R$ bilhões, com o impacto estimado sobre o gasto primário de 2027.</p>
+        <div class="table-wrap">
+          <table class="post-table">
+            <thead><tr><th>Medida</th><th>Etapa</th><th>Tipo</th><th class="n">Mín.</th><th class="n">Máx.</th><th>Fonte</th></tr></thead>
+            <tbody id="tab-medidas"></tbody>
+          </table>
+        </div>
+
+        <h2>Cuidados na leitura</h2>
+        <ul class="post-notes">
+          <li><b>Etapa 2 ainda é proposta</b>: o plano de 7/12 depende de aprovação do Congresso. Os cortes de 30% em emendas, fundos e custeio são acionados por um gatilho previsto na PEC; os valores aqui são as estimativas do governo para 2027.</li>
+          <li><b>Precatórios</b>: a proposta prevê negociação, revisão e compensação de dívidas judiciais. Parte do efeito pode ser só adiamento, por isso só entram a partir do cenário central.</li>
+          <li><b>Piso do SUS</b>: a mudança reduz a obrigação mínima de gasto em saúde, mas o governo pode gastar acima dela. As estimativas variam: a Frente pela Vida falou em R$ 10 a 20 bi por ano; outras entidades, em até R$ 10 bi. Por isso só entra no cenário amplo.</li>
+          <li><b>Limite de 2% do PLP 299/2026</b>: a redução do teto de crescimento de 2,5% para 2% é alcançada por contingenciamento, então já está contada na contenção da etapa 1 (a Consultoria do Senado estimou cerca de R$ 12,5 bi em 2027).</li>
+          <li><b>Sobreposição</b>: a nova regra de 1,8% da etapa 2 pode se sobrepor à etapa 1. Os números oficiais não deixam claro se o efeito foi medido a partir de 2,5% ou de 2%.</li>
+          <li><b>Horizontes</b>: a régua usa a formulação de R$ 150 a 200 bi por ano a partir de 2027. Outras falas da campanha mencionavam um ajuste nos primeiros 18 meses de governo. As medidas aqui valem para 2027, e novas rodadas de ajuste aumentam o percentual.</li>
+          <li><b>Régua imprecisa</b>: a campanha nunca detalhou de onde viriam os cortes do tesouraço.</li>
+        </ul>
+      </div>
+
+      <p class="post-signature">Marcelo Ferreira</p>
+
+      <hr class="post-divider">
+
+      <div class="post-references">
+        <p><strong>Fontes:</strong></p>
+        <ul>
+          <li><strong>Régua do tesouraço:</strong> <a href="https://www.terra.com.br/noticias/brasil/politica/boulos-rejeita-cortes-sociais-e-diz-que-tesouraco-foi-derrotado-nas-urnas,b41932c3ea246e0376630bd1b00f1e20tiefu468.html" target="_blank" rel="noopener">Terra / Estadão</a> (R$ 150 a 200 bi anuais em despesas primárias a partir de 2027).</li>
+          <li><strong>Etapa 1 (PLP 299/2026):</strong> <a href="https://www.diap.org.br/images/stories/NOTA_PLP_299_2026.pdf" target="_blank" rel="noopener">Nota técnica do DIAP</a> (contenção de R$ 12,8 a 18,3 bi); <a href="https://inesc.org.br/plp-299-2026-que-ajuste-fiscal-e-esse-que-esta-sendo-debatido-no-congresso/" target="_blank" rel="noopener">Inesc</a> (estimativa da Consultoria do Senado para o limite de 2%); <a href="https://cebes.org.br/frente-pela-vida-divulga-nota-contra-ajuste-fiscal-do-plp-299-2026/" target="_blank" rel="noopener">Frente pela Vida / Cebes</a> e <a href="https://www12.senado.leg.br/orcamento/documentos/estudos/tipos-de-estudos/notas-tecnicas-e-informativos/nota_informativa_texto_aprovado_plp_299_2026.pdf" target="_blank" rel="noopener">Consultoria de Orçamento do Senado</a> (piso do SUS).</li>
+          <li><strong>Etapa 2 (plano de 7/12/2026):</strong> <a href="https://istoedinheiro.com.br/pacote-fiscal-2026-economistas-teto-gastos-divida" target="_blank" rel="noopener">IstoÉ Dinheiro</a>, <a href="https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" target="_blank" rel="noopener">Sincovaga Notícias</a>, <a href="https://sempauta.com.br/noticia/54423/corte-de-emendas-freio-nos-gastos-e-aumento-de-impostos-entenda-o-novo-pacote-fiscal-do-governo.html" target="_blank" rel="noopener">Sem Pauta</a> e <a href="https://www.tribunadosertao.com.br/financas/2026/12/07/1039244-entenda-ponto-a-ponto-o-novo-pacote-fiscal-do-governo" target="_blank" rel="noopener">Tribuna do Sertão</a>.</li>
+          <li><strong>Campanha e reação ao tesouraço:</strong> <a href="https://m.imirante.com/noticias/brasil/2026/10/06/ipolitica-campanha-de-lula-associa-tesouraco-de-flavio-bolsonaro-a-cortes-em-programas-sociais" target="_blank" rel="noopener">Imirante / O Globo</a>, <a href="https://sbtnews.sbt.com.br/noticia/politica/lula-tesouraco-de-flavio-vai-meter-a-mao-no-trabalhador" target="_blank" rel="noopener">SBT News</a> e <a href="https://almapreta.com.br/sessao/politica/tesouraco-flavio-bolsonaro-desemprego-renda/" target="_blank" rel="noopener">Alma Preta / Dieese</a>.</li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="footer">
+      <p>© <span id="year">2026</span> Marcelo R.P. Ferreira. <span class="lang-pt">Alguns direitos reservados.</span><span class="lang-en">Some rights reserved.</span> <a href="http://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a></p>
+    </footer>
+
+  </div>
+
+<script src="assets/script.js"></script>
+<script>
+/* =====================================================================
+   DADOS — para atualizar, edite só este bloco.
+   tipo: "corte" (redução de fato), "incerto" (efeito sobre o gasto incerto, ex.: precatórios)
+         ou "potencial" (abre espaço para corte, ex.: piso do SUS).
+   min/max: impacto em gasto primário de 2027, em R$ bilhões.
+   Medidas com o mesmo texto em "etapa" formam uma faixa no medidor.
+   ===================================================================== */
+const ATUALIZADO = "08/12/2026";
+
+const TESOURACO = {
+  min: 150, max: 200,
+  fonte: "Campanha de Flávio Bolsonaro",
+  url: "https://www.terra.com.br/noticias/brasil/politica/boulos-rejeita-cortes-sociais-e-diz-que-tesouraco-foi-derrotado-nas-urnas,b41932c3ea246e0376630bd1b00f1e20tiefu468.html"
+};
+
+const MEDIDAS = [
+  { etapa: "Etapa 1 – PLP 299/2026 (nov/2026)", medida: "Contenção de despesas por contingenciamento (inclui o teto de 2%)", tipo: "corte", min: 12.8, max: 18.3,
+    fonte: "Nota técnica DIAP", url: "https://www.diap.org.br/images/stories/NOTA_PLP_299_2026.pdf" },
+  { etapa: "Etapa 1 – PLP 299/2026 (nov/2026)", medida: "Piso federal do SUS: imposto de exportação de petróleo fora do cálculo da RCL até 2030", tipo: "potencial", min: 10, max: 20,
+    fonte: "Frente pela Vida / Cebes", url: "https://cebes.org.br/frente-pela-vida-divulga-nota-contra-ajuste-fiscal-do-plp-299-2026/" },
+  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% nas emendas parlamentares", tipo: "corte", min: 17.2, max: 17.2,
+    fonte: "Sincovaga Notícias", url: "https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" },
+  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Revisão e combate a fraudes na Previdência e no BPC", tipo: "corte", min: 16, max: 16,
+    fonte: "IstoÉ Dinheiro", url: "https://istoedinheiro.com.br/pacote-fiscal-2026-economistas-teto-gastos-divida" },
+  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Precatórios: negociação, revisão e compensação de dívidas judiciais", tipo: "incerto", min: 15, max: 15,
+    fonte: "Sincovaga Notícias", url: "https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" },
+  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Nova regra de limite de gastos (PEC, 1,8% real)", tipo: "corte", min: 12.3, max: 12.3,
+    fonte: "Tribuna do Sertão", url: "https://www.tribunadosertao.com.br/financas/2026/12/07/1039244-entenda-ponto-a-ponto-o-novo-pacote-fiscal-do-governo" },
+  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Fundeb: parte da complementação da União passa a custear merenda e transporte escolar", tipo: "corte", min: 7.5, max: 7.5,
+    fonte: "Sem Pauta", url: "https://sempauta.com.br/noticia/54423/corte-de-emendas-freio-nos-gastos-e-aumento-de-impostos-entenda-o-novo-pacote-fiscal-do-governo.html" },
+  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Regras mais duras para concessões judiciais (mesmos critérios INSS/Justiça, inclui BPC)", tipo: "corte", min: 5.9, max: 5.9,
+    fonte: "IstoÉ Dinheiro", url: "https://istoedinheiro.com.br/pacote-fiscal-2026-economistas-teto-gastos-divida" },
+  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% no custeio administrativo (exceto saúde e educação)", tipo: "corte", min: 4.1, max: 4.1,
+    fonte: "Sincovaga Notícias", url: "https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" },
+  { etapa: "Etapa 2 – Plano de 7/12/2026", medida: "Corte de 30% nos fundos partidário e eleitoral", tipo: "corte", min: 0.5, max: 0.5,
+    fonte: "Sincovaga Notícias", url: "https://www.sincovaganoticias.com.br/governo-anuncia-novo-ajuste-fiscal-com-impacto-de-r-100-bilhoes/" }
+];
+/* ===================== fim dos dados ===================== */
+
+(function () {
+  const fmt = (n) => Number(n).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const pct = (n) => fmt(n) + "%";
+  const TIPOS = { corte: "Corte", incerto: "Incerto", potencial: "Potencial" };
+  const CORES = ["--c1", "--c2", "--c3", "--c4", "--c5", "--c6"].map((v) => `var(${v})`);
+  const metaMeio = (TESOURACO.min + TESOURACO.max) / 2;
+  const soma = (arr, k) => arr.reduce((s, m) => s + Number(m[k]), 0);
+
+  const CENARIOS = [
+    ["Conservador", ["corte"]],
+    ["Central", ["corte", "incerto"]],
+    ["Amplo", ["corte", "incerto", "potencial"]]
+  ].map(([nome, tipos]) => {
+    const sel = MEDIDAS.filter((m) => tipos.includes(m.tipo));
+    const min = soma(sel, "min"), max = soma(sel, "max");
+    return { nome, min, max, pmin: min / TESOURACO.max * 100, pmid: (min + max) / 2 / metaMeio * 100, pmax: max / TESOURACO.min * 100 };
+  });
+  const central = CENARIOS.find((c) => c.nome === "Central");
+
+  const etapas = [];
+  MEDIDAS.filter((m) => m.tipo !== "potencial").forEach((m) => {
+    let e = etapas.find((x) => x.etapa === m.etapa);
+    if (!e) { e = { etapa: m.etapa, min: 0, max: 0 }; etapas.push(e); }
+    e.min += Number(m.min); e.max += Number(m.max);
+  });
+  let acum = 0;
+  etapas.forEach((e) => { e.pmid = (e.min + e.max) / 2 / metaMeio * 100; acum += e.pmid; e.pacum = acum; });
+
+  const $ = (id) => document.getElementById(id);
+  $("atualizado").textContent = ATUALIZADO;
+  $("pct-mid").textContent = pct(central.pmid);
+  $("pct-min").textContent = pct(central.pmin);
+  $("pct-max").textContent = pct(central.pmax);
+  $("ref-min").textContent = TESOURACO.min;
+  $("ref-max").textContent = TESOURACO.max;
+
+  const faixa = (a, b) => a === b ? "R$ " + fmt(a) + " bi" : "R$ " + fmt(a) + "–" + fmt(b) + " bi";
+
+  const leg = $("legenda");
+  etapas.forEach((e, i) => {
+    const li = document.createElement("li");
+    const sw = document.createElement("span"); sw.className = "sw"; sw.style.background = CORES[i % CORES.length];
+    const nome = document.createElement("span"); nome.textContent = e.etapa;
+    const num = document.createElement("span"); num.className = "num"; num.textContent = faixa(e.min, e.max) + " · " + fmt(e.pmid) + " pontos";
+    li.append(sw, nome, num); leg.append(li);
+  });
+
+  const tc = $("tab-cenarios");
+  CENARIOS.forEach((c) => {
+    const tr = tc.insertRow();
+    [c.nome, fmt(c.min), fmt(c.max), pct(c.pmin), pct(c.pmid), pct(c.pmax)].forEach((v, i) => {
+      const td = tr.insertCell(); td.textContent = v; if (i > 0) td.className = "n";
+    });
+  });
+
+  const tm = $("tab-medidas");
+  MEDIDAS.forEach((m) => {
+    const tr = tm.insertRow();
+    tr.insertCell().textContent = m.medida;
+    tr.insertCell().textContent = m.etapa;
+    const tag = document.createElement("span"); tag.className = "tag " + m.tipo; tag.textContent = TIPOS[m.tipo] || m.tipo;
+    tr.insertCell().append(tag);
+    const c4 = tr.insertCell(); c4.className = "n"; c4.textContent = fmt(m.min);
+    const c5 = tr.insertCell(); c5.className = "n"; c5.textContent = fmt(m.max);
+    const c6 = tr.insertCell();
+    if (m.url) { const a = document.createElement("a"); a.href = m.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = m.fonte; c6.append(a); }
+    else c6.textContent = m.fonte;
+  });
+
+  const NS = "http://www.w3.org/2000/svg";
+  const el = $("gauge");
+  function desenha() {
+    el.replaceChildren();
+    const w = Math.max(280, Math.min(el.clientWidth || 560, 640));
+    const R = Math.min(w / 2 - 24, 260);
+    const esp = Math.max(22, R * 0.22);
+    const big = Math.max(28, Math.min(56, R * 0.26));
+    const cx = w / 2, cy = R + 22, h = cy + 70 + big * 0.3;
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", `Medidor: ${pct(central.pmid)} do tesouraço no cenário central`);
+    el.append(svg);
+
+    const ponto = (p, r) => { const t = Math.PI - Math.max(0, Math.min(p, 100)) / 100 * Math.PI; return [cx + r * Math.cos(t), cy - r * Math.sin(t)]; };
+    const setor = (p0, p1, rIn, rOut) => {
+      const [x0, y0] = ponto(p0, rOut), [x1, y1] = ponto(p1, rOut), [x2, y2] = ponto(p1, rIn), [x3, y3] = ponto(p0, rIn);
+      return `M${x0},${y0} A${rOut},${rOut} 0 0 1 ${x1},${y1} L${x2},${y2} A${rIn},${rIn} 0 0 0 ${x3},${y3} Z`;
+    };
+    const add = (tag, attrs, parent = svg) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); parent.append(n); return n; };
+
+    const tip = document.createElement("div"); tip.className = "tip"; tip.hidden = true; el.append(tip);
+    const mostra = (ev, linhas) => {
+      tip.replaceChildren();
+      linhas.forEach((t, i) => { const s = document.createElement(i === 0 ? "strong" : "div"); s.textContent = t; tip.append(s); });
+      tip.hidden = false;
+      const box = el.getBoundingClientRect();
+      const x = Math.min(ev.clientX - box.left + 12, box.width - tip.offsetWidth - 4);
+      tip.style.left = Math.max(0, x) + "px"; tip.style.top = (ev.clientY - box.top + 12) + "px";
+    };
+    const esconde = () => { tip.hidden = true; };
+
+    add("path", { d: setor(0, 100, R - esp, R), fill: "var(--track)" });
+    let ini = 0;
+    etapas.forEach((e, i) => {
+      const fim = ini + e.pmid;
+      const p = add("path", { d: setor(ini, Math.min(fim, 100), R - esp, R), fill: CORES[i % CORES.length] });
+      p.addEventListener("pointermove", (ev) => mostra(ev, [e.etapa, "Corte: " + faixa(e.min, e.max), "+" + fmt(e.pmid) + " pontos (acumulado " + pct(e.pacum) + ")"]));
+      p.addEventListener("pointerleave", esconde);
+      ini = fim;
+    });
+    const banda = add("path", { d: setor(central.pmin, Math.min(central.pmax, 100), R + 5, R + 11), fill: "var(--ref)" });
+    banda.addEventListener("pointermove", (ev) => mostra(ev, ["Faixa de incerteza (central)", pct(central.pmin) + " a " + pct(central.pmax)]));
+    banda.addEventListener("pointerleave", esconde);
+
+    [0, 25, 50, 75, 100].forEach((p) => {
+      const [x1, y1] = ponto(p, R - esp - 4), [x2, y2] = ponto(p, R - esp - 12), [lx, ly] = ponto(p, R - esp - 26);
+      add("line", { x1, y1, x2, y2, stroke: "var(--muted)" });
+      const t = add("text", { x: lx, y: ly + 4, class: "tick", "text-anchor": p === 0 ? "start" : p === 100 ? "end" : "middle" });
+      t.textContent = p + "%";
+    });
+
+    const [nx, ny] = ponto(central.pmid, R - esp / 2);
+    add("line", { x1: cx, y1: cy, x2: nx, y2: ny, stroke: "var(--fg)", "stroke-width": 3, "stroke-linecap": "round" });
+    add("circle", { cx, cy, r: 6, fill: "var(--fg)" });
+
+    const t1 = add("text", { x: cx, y: cy + 36 + big * 0.3, class: "big", "text-anchor": "middle", "font-size": big }); t1.textContent = pct(central.pmid);
+    const t2 = add("text", { x: cx, y: cy + 56 + big * 0.3, class: "sub", "text-anchor": "middle" }); t2.textContent = "do tesouraço, cenário central";
+  }
+  desenha();
+  let tmr; window.addEventListener("resize", () => { clearTimeout(tmr); tmr = setTimeout(desenha, 150); });
+})();
+</script>
+</body>
+</html>
